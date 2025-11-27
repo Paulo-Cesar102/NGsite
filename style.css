@@ -1,0 +1,223 @@
+/* Estilos do menu de navegação */
+nav {
+  margin: 27px auto 0; /* Margem superior e centralização horizontal */
+  position: relative; /* Necessário para posicionamento absoluto do .animation */
+  width: 100%; /* Largura total */
+  max-width: 590px; /* Largura máxima */
+  height: 50px; /* Altura do menu */
+  background-color: #34495e; /* Cor de fundo */
+  border-radius: 8px; /* Cantos arredondados */
+  font-size: 0; /* Remove espaço entre os elementos inline-block */
+}
+
+nav a {
+  line-height: 50px; /* Alinha verticalmente o texto */
+  height: 100%; /* Altura igual ao nav */
+  font-size: 15px; /* Tamanho do texto */
+  display: inline-block; /* Permite largura e altura */
+  position: relative; /* Necessário para o z-index funcionar */
+  z-index: 1; /* Sobrepõe a animação de fundo */
+  text-decoration: none; /* Remove sublinhado */
+  text-transform: uppercase; /* Letras maiúsculas */
+  text-align: center; /* Centraliza o texto */
+  color: white; /* Cor do texto */
+  cursor: pointer; /* Cursor de ponteiro ao passar */
+}
+
+nav .animation {
+  position: absolute; /* Posição absoluta dentro do nav */
+  height: 100%; /* Altura total */
+  top: 0; /* Alinhado ao topo */
+  z-index: 0; /* Fica atrás dos links */
+  transition: all 0.5s ease 0s; /* Transição suave */
+  border-radius: 8px; /* Cantos arredondados */
+}
+
+/* Define a largura de cada link para posicionamento da animação */
+a:nth-child(1) {
+  width: 100px;
+}
+a:nth-child(2) {
+  width: 110px;
+}
+a:nth-child(3) {
+  width: 100px;
+}
+a:nth-child(4) {
+  width: 160px;
+}
+a:nth-child(5) {
+  width: 120px;
+}
+
+/* Animação e cor para o link Home */
+nav .start-home,
+a:nth-child(1):hover ~ .animation {
+  width: 100px;
+  left: 0;
+  background-color: #1abc9c;
+}
+
+/* Animação e cor para o link Login */
+nav .start-about,
+a:nth-child(2):hover ~ .animation {
+  width: 110px;
+  left: 100px;
+  background-color: #e74c3c;
+}
+
+/* Animação e cor para o link Games */
+nav .start-blog,
+a:nth-child(3):hover ~ .animation {
+  width: 100px;
+  left: 210px;
+  background-color: #3498db;
+}
+
+/* Animação e cor para o link Contato */
+nav .start-portefolio,
+a:nth-child(4):hover ~ .animation {
+  width: 160px;
+  left: 310px;
+  background-color: #9b59b6;
+}
+
+/* Animação e cor para o link Referências */
+nav .start-contact,
+a:nth-child(5):hover ~ .animation {
+  width: 120px;
+  left: 470px;
+  background-color: #e67e22;
+}
+
+/* Estilo geral do corpo da página */
+body {
+  font-size: 12px; /* Tamanho base do texto */
+  font-family: sans-serif; /* Fonte genérica */
+  background: #2c3e50; /* Cor de fundo */
+}
+
+body, html {
+  height: 100%; /* Altura total para ambos */
+  margin: 0; /* Remove margem padrão */
+  padding: 0; /* Remove padding padrão */
+}
+
+/* Estilo do container principal (caso usado) */
+.container {
+  display: flex; /* Flexbox */
+  flex-direction: column; /* Coluna: elementos um abaixo do outro */
+  justify-content: center; /* Centraliza verticalmente */
+  align-items: left; /* Alinha à esquerda */
+  height: 100vh; /* Altura da tela inteira */
+  text-align: center; /* Centraliza texto (só funciona se for texto inline/inline-block) */
+}
+
+/* Espaçamento inferior nos iframes */
+iframe {
+  margin-bottom: 20px;
+}
+
+/* Estilo do título principal */
+h1 {
+  text-align: center;
+  margin: 40px 0 40px;
+  font-size: 30px;
+  color: #ecf0f1;
+  text-shadow: 2px 2px 4px #000000;
+  font-family: "Cherry Swash", cursive;
+}
+
+/* Subtítulo com estilo especial */
+.sub {
+  position: relative;
+  margin: 40px 0 40px;
+  text-align: center;
+  font-size: 40px;
+  color: #ecf0f1;
+  text-shadow: 2px 2px 4px #000000;
+  font-family: "Cherry Swash", cursive;
+  top: 500px; /* Desloca o subtítulo para baixo */
+}
+
+/* Estilo para parágrafos fixados no rodapé */
+p {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  color: #ecf0f1;
+  font-family: "Cherry Swash", cursive;
+  font-size: 16px;
+}
+
+/* Cor de destaque para texto dentro de <span> */
+span {
+  color: #2bd6b4;
+}
+
+/* Estilo do primeiro link fixado com imagem */
+#link-fixado {
+  position: fixed;
+  bottom: 500px; /* Distância do rodapé */
+  left: 150px; /* Distância da esquerda */
+  z-index: 1000; /* Fica acima de outros elementos */
+  padding-left: 300px;
+}
+
+#link-fixado img {
+  width: 200px;
+  height: auto;
+  cursor: pointer;
+  border-radius: 40px;
+  box-shadow: 10px 10px #b11c1c;
+}
+
+/* Segundo link fixado */
+#link2-fixado {
+  position: fixed;
+  bottom: 500px;
+  right: 1600px;
+  z-index: 1000;
+  padding-left: 300px;
+}
+
+#link2-fixado img {
+  width: 200px;
+  height: auto;
+  cursor: pointer;
+  border-radius: 40px;
+  box-shadow: 10px 10px #024d10;
+}
+
+/* Terceiro link fixado */
+#link3-fixado {
+  position: fixed;
+  bottom: 260px;
+  right: 1540px;
+  z-index: 1000;
+  padding-left: 300px;
+}
+
+#link3-fixado img {
+  width: 200px;
+  height: auto;
+  cursor: pointer;
+  border-radius: 40px;
+  box-shadow: 10px 10px #4d0247;
+}
+
+/* Quarto link fixado */
+#link4-fixado {
+  position: fixed;
+  top: 600px;
+  left: 1200px;
+  z-index: 1000;
+  padding-left: 300px;
+}
+
+#link4-fixado img {
+  width: 600px;
+  height: auto;
+  cursor: pointer;
+}

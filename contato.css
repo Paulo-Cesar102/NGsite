@@ -1,0 +1,211 @@
+/* contato.css - Estilo exclusivo para a página de contatos */
+
+nav {
+  margin: 27px auto 0;                  /* Margem superior de 27px, centraliza horizontalmente com 'auto' */
+  position: relative;                   /* Define o posicionamento relativo para os elementos filhos posicionados */
+  width: 100%;                          /* Largura total do container */
+  max-width: 590px;                     /* Limita a largura máxima a 590px */
+  height: 50px;                         /* Altura fixa de 50px */
+  background-color: #34495e;           /* Cor de fundo azul acinzentado */
+  border-radius: 8px;                   /* Cantos arredondados de 8px */
+  font-size: 0;                         /* Remove espaço entre elementos inline-block */
+}
+
+nav a {
+  line-height: 50px;                    /* Centraliza verticalmente o texto no link */
+  height: 100%;                         /* Altura igual à altura do nav */
+  font-size: 15px;                      /* Tamanho da fonte */
+  display: inline-block;                /* Exibe os links lado a lado */
+  position: relative;                   /* Permite posicionamento relativo (necessário para z-index) */
+  z-index: 1;                           /* Coloca os links acima do elemento de animação */
+  text-decoration: none;               /* Remove sublinhado dos links */
+  text-transform: uppercase;           /* Transforma o texto em letras maiúsculas */
+  text-align: center;                  /* Centraliza o texto */
+  color: white;                        /* Cor do texto branca */
+  cursor: pointer;                     /* Altera o cursor para ponteiro ao passar o mouse */
+}
+
+nav .animation {
+  position: absolute;                  /* Posiciona o elemento absolutamente dentro do nav */
+  height: 100%;                        /* Altura igual à do nav */
+  top: 0;                              /* Alinha no topo */
+  z-index: 0;                          /* Fica abaixo dos links */
+  transition: all 0.5s ease 0s;        /* Animação suave de 0.5 segundos */
+  border-radius: 8px;                  /* Cantos arredondados */
+}
+
+/* Define a largura de cada link com base em sua posição */
+a:nth-child(1) {
+  width: 100px;
+}
+a:nth-child(2) {
+  width: 110px;
+}
+a:nth-child(3) {
+  width: 100px;
+}
+a:nth-child(4) {
+  width: 160px;
+}
+a:nth-child(5) {
+  width: 120px;
+}
+
+/* Estilo e posição do fundo animado para cada item */
+nav .start-home,
+a:nth-child(1):hover ~ .animation {
+  width: 100px;
+  left: 0;
+  background-color: #1abc9c;          /* Cor verde água */
+}
+nav .start-about,
+a:nth-child(2):hover ~ .animation {
+  width: 110px;
+  left: 100px;
+  background-color: #e74c3c;          /* Vermelho */
+}
+nav .start-blog,
+a:nth-child(3):hover ~ .animation {
+  width: 100px;
+  left: 210px;
+  background-color: #3498db;          /* Azul */
+}
+nav .start-portefolio,
+a:nth-child(4):hover ~ .animation {
+  width: 160px;
+  left: 310px;
+  background-color: #9b59b6;          /* Roxo */
+}
+nav .start-contact,
+a:nth-child(5):hover ~ .animation {
+  width: 120px;
+  left: 470px;
+  background-color: #e67e22;          /* Laranja */
+}
+
+body {
+  font-size: 12px;                     /* Tamanho base da fonte */
+  font-family: sans-serif;            /* Tipo de fonte */
+  background: #2c3e50;                /* Cor de fundo da página */
+}
+
+h1 {
+  text-align: center;                 /* Centraliza o título */
+  margin: 40px 0 40px;                /* Espaçamento vertical acima e abaixo */
+  font-size: 30px;                    /* Tamanho do título */
+  color: #ecf0f1;                     /* Cor clara */
+  text-shadow: 2px 2px 4px #000000;   /* Sombra no texto */
+  font-family: "Cherry Swash", cursive; /* Fonte decorativa */
+}
+
+.sub {
+  position: relative;                 /* Permite posicionar com 'top' */
+  margin: 40px 0 40px;                /* Margem superior e inferior */
+  text-align: center;                 /* Centraliza o texto */
+  font-size: 40px;                    /* Tamanho da fonte */
+  color: #ecf0f1;                     /* Cor clara */
+  text-shadow: 2px 2px 4px #000000;   /* Sombra */
+  font-family: "Cherry Swash", cursive;
+  top: 500px;                         /* Deslocamento vertical */
+}
+
+p {
+  color: #ecf0f1;                     /* Cor do texto */
+  font-family: "Cherry Swash", cursive;
+  font-size: 16px;                    /* Tamanho da fonte */
+  line-height: 1.6;                   /* Altura da linha */
+  margin-top: 10px;                   /* Espaço acima do parágrafo */
+}
+
+footer p {
+  position: absolute;                /* Posicionamento absoluto */
+  bottom: 20px;                      /* Fixa a 20px do rodapé */
+  width: 100%;                       /* Largura total */
+  text-align: center;                /* Centraliza o texto */
+}
+
+.contato-container {
+  max-width: 900px;                  /* Largura máxima do container */
+  margin: 40px auto;                 /* Centraliza e adiciona margem vertical */
+  padding: 20px;                     /* Espaçamento interno */
+  background-color: #2b3e50;         /* Fundo azul escuro */
+  color: #ffffff;                    /* Texto branco */
+  border-radius: 15px;               /* Cantos arredondados */
+  box-shadow: 0 0 15px rgba(0,0,0,0.4); /* Sombra ao redor */
+  font-family: 'Segoe UI', sans-serif; /* Fonte padrão moderna */
+}
+
+.criador {
+  display: flex;                     /* Layout flexível */
+  flex-wrap: wrap;                   /* Permite quebra de linha em telas menores */
+  justify-content: space-between;   /* Espaço entre os itens */
+  align-items: center;              /* Alinha verticalmente */
+  margin-bottom: 40px;              /* Espaço abaixo */
+  background-color: #354a5f;        /* Fundo azul escuro */
+  padding: 20px;                    /* Espaçamento interno */
+  border-radius: 12px;              /* Cantos arredondados */
+}
+
+.criador-texto {
+  flex: 1 1 60%;                     /* Ocupa até 60% do espaço disponível */
+  padding-right: 20px;              /* Espaço à direita */
+}
+
+.criador-texto h2 a {
+  font-size: 24px;                  /* Tamanho do link */
+  color: #00ffd5;                   /* Cor ciano */
+  text-decoration: none;            /* Remove sublinhado */
+  transition: 0.3s ease;            /* Transição suave */
+}
+
+.criador-texto h2 a:hover {
+  text-decoration: underline;       /* Sublinhado ao passar o mouse */
+  color: #c80ea9;                   /* Muda para rosa */
+}
+
+.criador-texto p {
+  font-size: 18px;                  /* Fonte maior para destaque */
+  line-height: 1.6;                 /* Espaçamento entre linhas */
+  margin-top: 10px;                 /* Margem acima */
+}
+
+.criador-qrcode {
+  flex: 1 1 30%;                    /* Ocupa até 30% do espaço */
+  text-align: center;              /* Centraliza o conteúdo */
+}
+
+.criador-qrcode img {
+  max-width: 180px;                /* Largura máxima da imagem */
+  border-radius: 10px;             /* Cantos arredondados */
+  border: 2px solid #00ffd5;       /* Borda ciano */
+  box-shadow: 0 0 10px #00ffd5;    /* Brilho externo */
+}
+
+/* Responsividade para telas pequenas */
+@media (max-width: 768px) {
+  .criador {
+    flex-direction: column;        /* Alinha em coluna */
+    text-align: center;            /* Centraliza texto */
+  }
+
+  .criador-texto {
+    padding-right: 0;             /* Remove padding lateral */
+    margin-bottom: 20px;          /* Espaço inferior */
+  }
+}
+
+.descricao-final {
+  margin-top: 40px;                /* Espaço acima */
+  padding: 20px;                   /* Espaçamento interno */
+  background-color: #1e2e3e;       /* Cor de fundo mais escura */
+  border-radius: 12px;             /* Cantos arredondados */
+  text-align: center;              /* Centraliza o texto */
+  font-size: 16px;                 /* Tamanho da fonte */
+  line-height: 1.8;                /* Espaçamento entre linhas */
+  color: #ffffff;                  /* Cor do texto branca */
+  box-shadow: 0 0 10px rgba(0,0,0,0.3); /* Sombra suave */
+}
+
+.descricao-final strong {
+  color: #00ffd5;                  /* Destaca o texto em ciano */
+}

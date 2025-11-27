@@ -1,0 +1,73 @@
+<!-- Declaração do tipo de documento HTML -->
+<!DOCTYPE html>
+
+<!-- Início do documento HTML com idioma definido como inglês -->
+<html lang="en">
+
+<head>
+    <!-- Define a codificação de caracteres como UTF-8 -->
+    <meta charset="UTF-8">
+
+    <!-- Torna o site responsivo em dispositivos móveis -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título que aparece na aba do navegador -->
+    <title>Jogo do mario</title>
+
+    <!-- Link para o arquivo CSS externo que estiliza a página -->
+    <link rel="stylesheet" href="mario.css">
+
+    <!-- Link para o arquivo JavaScript, com 'defer' para carregar após o HTML -->
+    <script src="mario.js" defer></script>
+
+    <!-- Importa a fonte "Press Start 2P" do Google Fonts (estilo retrô) -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav>
+        <a class="inicio-button" href="/index.html">Home</a>
+      <!-- Link que leva de volta à página inicial com a classe "button" (provavelmente estilizada via CSS) -->
+    </nav>
+
+    <!-- Áudio que será tocado automaticamente em loop -->
+    <audio id="musica" autoplay src="musica/videoplayback (2).m4a" loop></audio>
+
+    <!-- Botão que permite alternar entre som ligado e mudo -->
+    <button id="controle">🔊 Som</button>
+
+    <!-- Exibição da pontuação do jogador -->
+    <span class="score">Pontuação:</span>
+    <span class="scoreValor">00</span>
+
+    <!-- Menu de Game Over (aparece quando o jogador perde) -->
+    <div class="menu">
+        <!-- Mensagem de fim de jogo -->
+        <span class="gameover">Game-Over!</span>
+
+        <!-- Texto indicando pontuação final -->
+        <span class="pontuacao">Score:</span>
+
+        <!-- Valor final da pontuação -->
+        <span class="scoreFinal">00</span>
+
+        <!-- Botão para reiniciar o jogo -->
+        <button class="btn-play">Restart</button>
+    </div>
+
+    <!-- Área principal onde o jogo acontece -->
+    <div class="game-board">
+        <!-- Imagem de nuvens no fundo -->
+        <img src="imgs/clouds.png" alt="nuvens" class="clouds">
+
+        <!-- Imagem do cano (pipe) que o Mario deve evitar -->
+        <img src="imgs/pipe.png" alt="pipe" class="pipe">
+
+        <!-- Imagem do Mario (personagem principal) -->
+        <img src="imgs/mario.gif" alt="mario" class="mario">
+    </div>
+
+</body>
+
+</html>

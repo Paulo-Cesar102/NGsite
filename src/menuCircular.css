@@ -1,0 +1,64 @@
+/* Importa a fonte 'Economica' do Google Fonts com pesos 400 e 700 */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* Estilos gerais do corpo da página */
+body {
+  background: #c0392b; /* Cor de fundo padrão (vermelho escuro) */
+  font-family: 'Economica', sans-serif; /* Usa a fonte importada */
+  text-transform: uppercase; /* Transforma todo o texto em maiúsculas */
+  letter-spacing: 0.1em; /* Espaçamento entre letras */
+  overflow: hidden; /* Esconde qualquer conteúdo que ultrapasse o body */
+  margin: 0;
+  padding: 0;
+}
+
+/* Estilo para o botão que ativa ou representa o menu circular */
+.inicio-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: linear-gradient(145deg, #ff0055, #ff7700);
+  color: #fff;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 14px;
+  padding: 12px 24px;
+  border: 4px solid #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #ff0055, 0 0 20px #ff0055, 0 0 30px #ff7700;
+  animation: pulse 1.2s infinite alternate;
+  transition: transform 0.2s ease-in-out;
+  text-shadow: 1px 1px 0 #000;
+  text-decoration: none;
+}
+
+.inicio-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #ff0055, 0 0 40px #ff7700;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 10px #ff0055, 0 0 20px #ff7700;
+  }
+  100% {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff0055, 0 0 40px #ff7700;
+  }
+}
+/* Estilo do círculo onde os links são posicionados */
+#circle {
+  position: absolute; /* Permite posicionar livremente */
+  border-radius: 50%; /* Forma circular */
+  border: 2px solid #fff; /* Borda branca */
+  z-index: 2; /* Fica abaixo dos links e botão */
+  overflow: visible; /* Permite que conteúdo transborde o círculo */
+}
+
+/* Garante que html e body ocupem 100% da altura da tela */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}

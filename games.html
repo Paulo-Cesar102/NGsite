@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!-- Declara o tipo de documento como HTML5 -->
+
+<html lang="pt-br">
+<!-- Início do documento HTML, com o idioma definido como português do Brasil -->
+
+  <head>
+    <!-- Início do cabeçalho do documento (contém metadados e links externos) -->
+
+    <meta charset="UTF-8" />
+    <!-- Define a codificação de caracteres como UTF-8 (compatível com acentuação e caracteres especiais) -->
+ 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Faz com que a página se adapte ao tamanho da tela do dispositivo, essencial para design responsivo -->
+
+    <title>NG GAMES</title>
+    <!-- Título da aba do navegador -->
+
+    <link rel="shortcut icon" href="/img/NgLogo.png" type="image/x-icon">
+    <!-- Define o ícone que será exibido na aba do navegador (favicon) -->
+
+    <!-- CSS do menu circular -->
+    <link rel="stylesheet" href="./src/menuCircular.css" />
+    <!-- Importa a folha de estilos CSS responsável pela aparência do menu circular -->
+
+  </head>
+
+  <body class="menu-circular-page">
+    <!-- Início do corpo da página, com uma classe que provavelmente aplica estilos específicos à página -->
+
+    <audio id="musica" autoplay src="/audio/DiscordBG.m4a" loop></audio>
+    <!-- Elemento de áudio que toca automaticamente ao carregar a página e fica em loop, com a música de fundo -->
+
+    <nav>
+      <!-- Início da barra de navegação -->
+
+      <a class="inicio-button" href="index.html">Home</a>
+      <!-- Link que leva de volta à página inicial com a classe "button" (provavelmente estilizada via CSS) -->
+
+      <div class="animation start-game"></div>
+      <!-- Div com classes para animação de início de jogo (possivelmente usada para efeito visual ou interação) -->
+
+      <div id="menu-circular-page"></div>
+      <!-- Div com ID específico usada para exibir ou montar o menu circular dinamicamente via JavaScript -->
+
+    </nav>
+
+    <!-- JS do menu circular -->
+    <script src="./src/menu.js" defer></script>
+    <!-- Importa o script JavaScript que provavelmente contém a lógica do menu circular. O atributo "defer" faz com que ele seja carregado após o HTML ser completamente analisado -->
+
+  </body>
+</html>
+<!-- Fim do documento HTML -->

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<!-- Define o tipo de documento como HTML5 -->
+
+<html lang="en">
+<!-- Define o idioma da página como inglês -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Define a codificação de caracteres como UTF-8 -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Configura a visualização para dispositivos móveis -->
+
+    <title>Document</title>
+    <!-- Título da aba do navegador -->
+
+    <link rel="stylesheet" href="calculadora.css">
+    <!-- Importa o arquivo de estilos CSS externo -->
+
+    <script src="calculadora.js" defer></script>
+    <!-- Importa o arquivo JavaScript externo com defer para carregar após o HTML -->
+</head>
+
+<body>
+    <!-- Corpo da página -->
+     
+    <nav>
+        <a class="inicio-button" href="/index.html">Home</a>
+      <!-- Link que leva de volta à página inicial com a classe "button" (provavelmente estilizada via CSS) -->
+    </nav>
+    <div id="video-overlay">
+        <!-- Div que cobre a tela com o vídeo de introdução -->
+        <video id="introVideo" autoplay>
+            <!-- Vídeo que será reproduzido automaticamente ao carregar a página -->
+            <source src="video/jogoCalculadora.mp4" type="video/mp4">
+            <!-- Fonte do vídeo no formato MP4 -->
+        </video>
+    </div>
+
+    <img id="explosao" src="https://media1.tenor.com/m/eEs1jRy5UXgAAAAC/house-explosion.gif" alt="Explosão">
+    <!-- Imagem GIF que simula uma explosão, inicialmente oculta -->
+
+    <div class="calculadora">
+        <!-- Container principal da calculadora -->
+
+        <audio id="somExplosao" src="https://www.soundjay.com/mechanical/sounds/explosion-01.mp3"></audio>
+        <!-- Elemento de áudio que reproduz o som de explosão -->
+
+        <h1>Calculadora</h1>
+        <!-- Título da calculadora -->
+
+        <div class="resultado" id="resultado"></div>
+        <!-- Área onde os números e o resultado são exibidos -->
+
+        <div class="botoes">
+            <!-- Container para os botões da calculadora -->
+
+            <button class="btn" onclick="apagar()">C</button>
+            <!-- Botão para apagar tudo -->
+
+            <button class="btn" onclick="voltar('<')">&lt;</button>
+            <!-- Botão para apagar o último caractere -->
+
+            <button class="btn" onclick="insert('/')">/</button>
+            <!-- Botão para inserir divisão -->
+
+            <button class="btn" onclick="insert('*')">x</button>
+            <!-- Botão para inserir multiplicação -->
+
+            <button class="btn" onclick="insert('7')">7</button>
+            <button class="btn" onclick="insert('8')">8</button>
+            <button class="btn" onclick="insert('9')">9</button>
+            <button class="btn" onclick="insert('-')">-</button>
+            <!-- Botões dos números e do operador de subtração -->
+
+            <button class="btn" onclick="insert('4')">4</button>
+            <button class="btn" onclick="insert('5')">5</button>
+            <button class="btn" onclick="insert('6')">6</button>
+            <button class="btn" onclick="insert('+')">+</button>
+            <!-- Botões dos números e do operador de adição -->
+
+            <button class="btn" onclick="insert('1')">1</button>
+            <button class="btn" onclick="insert('2')">2</button>
+            <button class="btn" onclick="insert('3')">3</button>
+            <button class="btn" onclick="calcular('=')">=</button>
+            <!-- Botões dos números e o botão de igual para calcular -->
+
+            <button class="btn zero" onclick="insert('0')">0</button>
+            <!-- Botão zero (ocupa duas colunas) -->
+
+            <button class="btn" onclick="insert('.')">.</button>
+            <!-- Botão para inserir ponto decimal -->
+        </div>
+
+    </div>
+
+</body>
+</html>

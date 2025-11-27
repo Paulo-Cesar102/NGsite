@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"); /* Importa a fonte Poppins do Google Fonts com vários pesos */
+
+/* Reset global e definição da fonte padrão */
+*{
+    margin: 0; /* Remove as margens padrão de todos os elementos */
+    padding: 0; /* Remove o preenchimento padrão de todos os elementos */
+    box-sizing: border-box; /* Inclui padding e borda no cálculo do tamanho dos elementos */
+    font-family: Poppins, sans-serif; /* Define a fonte padrão como Poppins, com fallback sans-serif */
+}
+
+/* Estilo do corpo da página */
+body{
+    display: flex; /* Usa Flexbox para organizar os elementos filhos */
+    background-color: #191919; /* Define o fundo como um tom escuro */
+    min-height: 100vh;  /* Garante altura mínima de 100% da altura da janela */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    flex-direction: column; /* Organiza os elementos filhos em coluna */
+    justify-content: center; /* Alinha os itens horizontalmente ao centro */
+    color: white; /* Define a cor do texto como branca */
+}
+
+.inicio-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: linear-gradient(145deg, #ff0055, #ff7700);
+    color: #fff;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 14px;
+    padding: 12px 24px;
+    border: 4px solid #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #ff0055, 0 0 20px #ff0055, 0 0 30px #ff7700;
+    animation: pulse 1.2s infinite alternate;
+    transition: transform 0.2s ease-in-out;
+    text-shadow: 1px 1px 0 #000;
+    text-decoration: none;
+  }
+  
+  .inicio-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ff0055, 0 0 40px #ff7700;
+  }
+  
+  @keyframes pulse {
+    0% {
+      transform: scale(1);
+      box-shadow: 0 0 10px #ff0055, 0 0 20px #ff7700;
+    }
+    100% {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #ff0055, 0 0 40px #ff7700;
+    }
+  }
+
+/* Estilo da área do canvas do jogo */
+.canvas{
+    background-color: #000; /* Define fundo preto */
+    position: relative; /* Define posição relativa (necessária para elementos posicionados dentro dela) */
+    z-index: 1; /* Define a camada de profundidade como 1 (para controle de sobreposição) */
+    transition: filter 0.3s ease; /* Suaviza transições de filtro aplicadas ao elemento */
+}
+
+/* Estilização do bloco de pontuação */
+.score{
+    display: flex; /* Usa Flexbox */
+    flex-direction: column; /* Organiza os itens verticalmente */
+    align-items: center; /* Centraliza os itens na horizontal */
+    font-size: 1.8rem; /* Tamanho da fonte base da pontuação */
+    font-weight: 600; /* Peso da fonte semi-negrito */
+}
+
+/* Valor atual da pontuação */
+.scoreValor{
+    font-weight: 700; /* Peso da fonte negrito */
+    font-size: 2.5rem; /* Tamanho maior para destacar o valor */
+    display: block; /* Exibe como bloco (caso esteja em um elemento inline) */
+    margin-top: -10px; /* Move para cima 10px */
+    margin-left: 20px; /* Move para a direita 20px */
+}
+
+/* Pontuação final (exibida ao terminar o jogo) */
+.scoreFinal{
+    font-weight: 500; /* Peso médio da fonte */
+    font-size: 1.5rem; /* Tamanho um pouco menor que o valor atual */
+}
+
+/* Estilo do menu de fim de jogo */
+.menu{
+    text-transform: uppercase; /* Transforma o texto para letras maiúsculas */
+    position: absolute; /* Posicionamento absoluto (em relação ao ancestral com position relative) */
+    display: none; /* Oculta o menu por padrão */
+    flex-direction: column; /* Organiza os elementos verticalmente */
+    align-items: center; /* Centraliza os itens */
+    z-index: 2; /* Coloca acima do canvas (que está em z-index: 1) */
+}
+
+/* Texto de "game over" */
+.gameover{
+    text-transform: uppercase; /* Texto em letras maiúsculas */
+    font-size: 1.5rem; /* Tamanho do texto */
+    font-weight: 600; /* Peso da fonte semi-negrito */
+}
+
+/* Botão de "jogar novamente" */
+.btn-play{
+    border: none; /* Remove a borda padrão */
+    border-radius: 100px; /* Borda totalmente arredondada (pílula) */
+    padding: 10px 15px 10px 12px; /* Espaçamento interno (cima, direita, baixo, esquerda) */
+    font-size: 1rem; /* Tamanho da fonte padrão */
+    display: flex; /* Flexbox para alinhar conteúdo interno */
+    align-items: center; /* Centraliza verticalmente o conteúdo */
+    justify-content: center; /* Centraliza horizontalmente o conteúdo */
+}

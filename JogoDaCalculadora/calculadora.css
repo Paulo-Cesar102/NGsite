@@ -1,0 +1,153 @@
+/* Remove margem e padding padrão de todos os elementos e ajusta box-sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estiliza o corpo da página */
+body {
+    background-image: linear-gradient(to right, #000000, #55093e); /* Degradê do preto pro roxo escuro */
+    font-family: Arial, Helvetica, sans-serif; /* Fonte usada na página */
+    color: white; /* Cor padrão do texto */
+    height: 100vh; /* Altura total da tela */
+    display: flex; /* Flexbox para centralizar o conteúdo */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+}
+
+.inicio-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: linear-gradient(145deg, #ff0055, #ff7700);
+    color: #fff;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 14px;
+    padding: 12px 24px;
+    border: 4px solid #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #ff0055, 0 0 20px #ff0055, 0 0 30px #ff7700;
+    animation: pulse 1.2s infinite alternate;
+    transition: transform 0.2s ease-in-out;
+    text-shadow: 1px 1px 0 #000;
+    text-decoration: none;
+  }
+  
+  .inicio-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ff0055, 0 0 40px #ff7700;
+  }
+  
+  @keyframes pulse {
+    0% {
+      transform: scale(1);
+      box-shadow: 0 0 10px #ff0055, 0 0 20px #ff7700;
+    }
+    100% {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #ff0055, 0 0 40px #ff7700;
+    }
+  }
+
+/* Estilo principal da calculadora */
+.calculadora {
+    background-color: #000000; /* Fundo preto */
+    border-radius: 10px; /* Cantos arredondados */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.7); /* Sombra ao redor */
+    width: 320px; /* Largura fixa */
+    padding: 20px; /* Espaço interno */
+    display: flex;
+    flex-direction: column; /* Elementos em coluna */
+    align-items: center; /* Alinha ao centro */
+}
+
+/* Título da calculadora */
+h1 {
+    margin-bottom: 10px; /* Espaço abaixo do título */
+}
+
+/* Tela onde aparece o resultado */
+.resultado {
+    width: 100%; /* Ocupa toda a largura */
+    height: 60px; /* Altura fixa */
+    background-color: white; /* Fundo branco */
+    color: #e255c5; /* Texto rosa */
+    font-size: 36px; /* Tamanho grande do número */
+    text-align: right; /* Alinha os números à direita */
+    padding: 10px; /* Espaço interno */
+    border-radius: 5px; /* Cantos arredondados */
+    margin-bottom: 15px; /* Espaço abaixo da tela */
+    overflow: hidden; /* Esconde texto que ultrapassar */
+}
+
+/* Grade de botões da calculadora */
+.botoes {
+    display: grid; /* Usa grid layout */
+    grid-template-columns: repeat(4, 1fr); /* 4 colunas iguais */
+    gap: 10px; /* Espaço entre os botões */
+    width: 100%;
+}
+
+/* Estilo dos botões */
+.btn {
+    height: 60px; /* Altura padrão */
+    background-color: rgba(95, 13, 95, 0.8); /* Roxo escuro semi-transparente */
+    color: white; /* Cor do texto */
+    border: #0f0f0f solid 2px; /* Borda preta */
+    border-radius: 5px; /* Arredondamento */
+    font-size: 24px; /* Tamanho da fonte dos números */
+    cursor: pointer; /* Mostra mãozinha ao passar o mouse */
+    transition: background-color 0.3s ease; /* Transição suave ao passar o mouse */
+}
+
+/* Cor do botão quando o mouse está em cima */
+.btn:hover {
+    background-color: #7a0c5b; /* Roxo mais claro */
+}
+
+/* Cor do botão enquanto está sendo clicado */
+.btn:active {
+    background-color: #55093e; /* Roxo escuro */
+}
+
+/* Faz o botão "0" ocupar duas colunas */
+.btn.zero {
+    grid-column: span 2;
+}
+
+/* GIF da explosão — começa invisível e ocupa toda a tela */
+#explosao {
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+/* Overlay do vídeo que cobre toda a tela */
+#video-overlay {
+    position: fixed; /* Fica fixo na tela */
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: black; /* Fundo preto */
+    display: flex; /* Centraliza o vídeo */
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* Fica acima de tudo */
+}
+
+/* Calculadora escondida por padrão (até o vídeo acabar) */
+.calculadora {
+    display: none;
+}
+
+/* Estilo do vídeo */
+video {
+    max-width: 90%;
+    max-height: 90%;
+    border: 4px solid white; /* Borda branca ao redor do vídeo */
+    border-radius: 10px;
+} 

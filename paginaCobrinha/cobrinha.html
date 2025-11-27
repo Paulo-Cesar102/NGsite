@@ -1,0 +1,49 @@
+<!DOCTYPE html> <!-- Define o tipo de documento como HTML5 -->
+<html lang="en"> <!-- Define o idioma da página como inglês -->
+<head>
+    <meta charset="UTF-8"> <!-- Define a codificação de caracteres como UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Garante responsividade em dispositivos móveis -->
+    <title>Document</title> <!-- Título da aba do navegador -->
+
+    <!-- Importa o ícone "sports_esports" do Google Icons com estilo "Material Symbols Outlined" -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=sports_esports" />
+
+    <!-- Importa o arquivo de estilos CSS local chamado 'cobrinha.css' -->
+    <link rel="stylesheet" href="cobrinha.css">
+
+    <!-- Importa o arquivo JavaScript local chamado 'cobrinha.js', com defer para executar após o carregamento do HTML -->
+    <script src="cobrinha.js" defer></script>
+</head>
+
+<body>
+
+    <nav>
+        <a class="inicio-button" href="/index.html">Home</a>
+      <!-- Link que leva de volta à página inicial com a classe "button" (provavelmente estilizada via CSS) -->
+    </nav>
+
+    <!-- Seção de pontuação do jogo -->
+    <div class="score">
+        score: <span class="scoreValor">00</span> <!-- Valor da pontuação (dinâmico) -->
+    </div>
+
+    <!-- Menu exibido quando o jogo termina -->
+    <div class="menu">
+        <span class="gameover">Game-Over!</span> <!-- Texto informando que o jogo acabou -->
+        <span class="scoreFinal">Score: </span> <!-- Exibe a pontuação final -->
+        
+        <!-- Botão para reiniciar o jogo -->
+        <button class="btn-play">
+            Jogar novamente!
+            <span class="material-symbols-outlined"> <!-- Ícone de controle (videogame) -->
+                sports_esports
+            </span>
+        </button>
+    </div>
+
+    <!-- Área onde o jogo acontece (canvas para desenhar o jogo da cobrinha) -->
+    <canvas class="canvas" width="600" height="600">
+        <!-- Fallback para navegadores que não suportam canvas -->
+    </canvas>
+</body>
+</html>

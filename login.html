@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!-- Define o tipo do documento como HTML5 -->
+
+<html lang="pt-BR">
+<!-- Início do documento HTML, com idioma definido como português do Brasil -->
+
+<head>
+  <!-- Cabeçalho do documento, contendo metadados e links externos -->
+
+  <meta charset="UTF-8">
+  <!-- Define a codificação de caracteres como UTF-8, compatível com acentos e símbolos -->
+
+  <title>Login - NG GAMES</title>
+  <!-- Define o título da página que aparece na aba do navegador -->
+
+  <link rel="shortcut icon" href="/img/NgLogo.png" type="image/x-icon">
+  <!-- Define o ícone (favicon) exibido na aba do navegador -->
+
+  <link rel="stylesheet" href="login.css">
+  <!-- Importa o arquivo CSS externo com os estilos da página de login -->
+
+</head>
+
+<body>
+  <!-- Início do corpo da página -->
+
+  <div class="container">
+    <!-- Div de contêiner central para o formulário e o botão de voltar -->
+
+    <form action="index.html" method="get">
+      <!-- Início do formulário de login. O "action" define que, ao enviar, vai para "index.html" com método GET -->
+
+      <label for="usuario">Nome do usuário:</label>
+      <!-- Rótulo do campo de nome de usuário, associado ao input pelo atributo "for" -->
+
+      <input type="text" id="usuario" name="usuario" required>
+      <!-- Campo de entrada para o nome do usuário. "required" obriga o preenchimento -->
+
+      <label for="senha">Senha:</label>
+      <!-- Rótulo do campo de senha -->
+
+      <input type="password" id="senha" name="senha" required>
+      <!-- Campo de entrada para senha. O tipo "password" oculta os caracteres. "required" obriga o preenchimento -->
+
+      <input type="submit" value="Login">
+      <!-- Botão que envia o formulário -->
+
+    </form>
+
+    <div class="voltar">
+      <!-- Div que contém o botão de voltar para a página inicial -->
+
+      <a href="index.html">
+        <!-- Link que leva de volta para a página inicial -->
+
+        <button type="button">Voltar para a Página Inicial</button>
+        <!-- Botão dentro do link, com tipo "button" para não enviar formulário -->
+
+      </a>
+    </div>
+
+  </div>
+</body>
+
+</html>
+<!-- Fim do documento HTML -->

@@ -1,0 +1,124 @@
+/* Estilo exclusivo da página SOBRE */
+body.sobre {
+  background-color: #2c3e50; /* Cor de fundo escura para o corpo da página */
+  color: #ecf0f1; /* Cor padrão do texto (claro) */
+  font-family: 'Arial', sans-serif; /* Fonte usada na página */
+  margin: 0; /* Remove margem externa do body */
+  padding: 20px; /* Espaçamento interno ao redor do conteúdo */
+}
+
+/* Título principal centralizado */
+.sobre h1 {
+  text-align: center; /* Centraliza o texto */
+  color: #ffffff; /* Cor do texto branca */
+  margin-bottom: 20px; /* Espaço abaixo do título */
+}
+
+/* Subtítulo h2 centralizado */
+.sobre h2 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+/* Subtítulo h3 centralizado */
+.sobre h3 {
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+/* Estilo para seções de conteúdo */
+.sobre section {
+  max-width: 800px; /* Largura máxima do conteúdo */
+  margin: 0 auto; /* Centraliza horizontalmente */
+  padding: 20px; /* Espaçamento interno */
+}
+
+/* Estiliza listas não ordenadas */
+.sobre ul {
+  list-style-type: disc; /* Bolinhas como marcadores */
+  padding-left: 20px; /* Recuo à esquerda */
+}
+
+/* Estilo da tabela */
+.sobre table {
+  width: 100%; /* Ocupa toda a largura disponível */
+  border-collapse: collapse; /* Colapsa as bordas da tabela */
+  margin-top: 10px; /* Espaço acima da tabela */
+}
+
+/* Aplica borda à tabela e suas células */
+.sobre table, .sobre th, .sobre td {
+  border: 1px solid #ecf0f1; /* Borda clara */
+}
+
+/* Estiliza as células da tabela */
+.sobre th, .sobre td {
+  padding: 10px; /* Espaçamento interno das células */
+  text-align: left; /* Alinhamento do texto à esquerda */
+}
+
+/* Estilo do formulário */
+.sobre form {
+  margin-top: 30px; /* Espaço acima do formulário */
+  background-color: #34495e; /* Fundo escuro do formulário */
+  padding: 20px; /* Espaçamento interno */
+  border-radius: 8px; /* Bordas arredondadas */
+}
+
+/* Estilo dos rótulos dos campos do formulário */
+.sobre form label {
+  display: block; /* Ocupa uma linha inteira */
+  margin-top: 10px; /* Espaço acima do rótulo */
+  font-weight: bold; /* Texto em negrito */
+}
+
+/* Estilo dos campos de entrada, seleção e textarea */
+.sobre form input[type="text"],
+.sobre form select,
+.sobre form textarea {
+  width: 100%; /* Largura total do contêiner */
+  padding: 10px; /* Espaçamento interno */
+  margin-top: 5px; /* Espaço acima do campo */
+  border: none; /* Remove borda padrão */
+  border-radius: 4px; /* Bordas arredondadas */
+}
+
+/* Estilo do botão de envio do formulário */
+.sobre form input[type="submit"] {
+  background-color: #1abc9c; /* Cor de fundo verde-água */
+  color: white; /* Texto branco */
+  padding: 10px 20px; /* Espaçamento interno horizontal e vertical */
+  margin-top: 15px; /* Espaço acima do botão */
+  border: none; /* Sem borda */
+  border-radius: 4px; /* Bordas arredondadas */
+  cursor: pointer; /* Cursor de mão ao passar o mouse */
+  transition: background-color 0.3s; /* Animação de transição suave */
+}
+
+/* Cor do botão ao passar o mouse */
+.sobre form input[type="submit"]:hover {
+  background-color: #16a085; /* Tom mais escuro de verde-água */
+}
+
+/* Estilo do rodapé da página */
+.sobre footer {
+  text-align: center; /* Centraliza o texto */
+  margin-top: 40px; /* Espaço acima do rodapé */
+  font-size: 14px; /* Tamanho menor da fonte */
+  color: #bdc3c7; /* Cinza claro */
+}
+
+/* Estilo de parágrafos */
+.sobre p {
+  position: static; /* Posição padrão (não relativa ou absoluta) */
+  display: block; /* Mostra como bloco */
+  margin-bottom: 15px; /* Espaço abaixo do parágrafo */
+  line-height: 1.5; /* Altura da linha para facilitar leitura */
+}
+
+/* Estilo padrão para links */
+a {
+  color: #1abc9c; /* Cor verde-água */
+}
